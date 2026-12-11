@@ -73,3 +73,6 @@ Meadow Loop, Tabletop Valley, Whoop Alley, Cliffhanger, Quarry Climb (hill climb
 * Custom 2D physics (`src/physics.rs`): rigid frame plus two wheels on spring/damper suspension with travel limits, tire friction impulses, an engine with torque curve, clutch and gearbox, and engine reaction torque, which is what makes in-air throttle control work.
 * All sound is synthesized at startup (`src/audio.rs`); no audio files.
 * `cargo test` checks the physics (settling, acceleration, wheelies, in-air rotation, crashes) and has a robot rider finish every built-in track.
+
+## Licence
+MX Bike is free software. The code is licensed under the **GNU General Public License v3.0 or later** ([LICENSE](LICENSE)): anyone can share and change it, but anything they release from it must stay free and open source too. The art, sounds and built-in tracks are licensed under **CC BY 4.0** ([LICENSE-ASSETS.md](LICENSE-ASSETS.md)).
