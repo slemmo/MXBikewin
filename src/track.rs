@@ -262,11 +262,13 @@ mod tests {
     }
 
     #[test]
-    fn file_names_work_on_windows() {
-        assert_eq!(sanitize("Con"), "con_");
-        assert_eq!(sanitize("COM1"), "com1_");
-        assert_eq!(sanitize("Combo"), "combo");
-        assert_eq!(sanitize("Big: Jump?"), "big__jump");
+    fn reserved_windows_names_get_suffix() {
+        assert_eq!(sanitize("CON"), "con_");
+        assert_eq!(sanitize("Com1"), "com1_");
+        assert_eq!(sanitize("lpt9"), "lpt9_");
+        assert_eq!(sanitize("com10"), "com10");
+        assert_eq!(sanitize("Console"), "console");
+        assert_eq!(sanitize("My Track!"), "my_track");
     }
 
     #[test]
